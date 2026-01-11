@@ -1,0 +1,18 @@
+# 依赖与编译产物
+boost_1_79_0.tar.gz
+build/
+*.so
+*.a
+*.o
+
+# 大体积数据文件
+*.vtg
+*.gz
+*.tar
+*.zip
+*.7z
+
+# 缓存与配置
+__pycache__/
+.vscode/
+.idea/

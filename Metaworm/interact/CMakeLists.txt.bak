@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+project(interact)
+add_compile_options(-fPIC -std=gnu++11)
+# 显式添 Python 3.8 头文件路径
+include_directories(/usr/include/python3.8)
+add_library(interact SHARED interact.cpp) 
